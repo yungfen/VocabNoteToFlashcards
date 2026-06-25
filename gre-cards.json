@@ -1000,6 +1000,112 @@
         "grandiloquence"
       ],
       "page": 5
+    },
+    {
+      "word": "predilection",
+      "pos": "n.",
+      "zh": "偏愛",
+      "def": "a strong liking",
+      "syn": [],
+      "page": 8
+    },
+    {
+      "word": "chortle",
+      "pos": "v.",
+      "zh": "咯咯笑",
+      "def": "to chuckle, laugh merrily, often in a breathy, muffled way",
+      "syn": [],
+      "page": 8
+    },
+    {
+      "word": "didactic",
+      "pos": "adj.",
+      "zh": "教誨意味過重的",
+      "def": "instructive, especially excessively (overly) so",
+      "syn": [],
+      "page": 8
+    },
+    {
+      "word": "decorous",
+      "pos": "adj.",
+      "zh": "得體的；合宜的",
+      "def": "characterized by good taste in manners and conduct",
+      "syn": [],
+      "page": 8,
+      "notes": "decorate"
+    },
+    {
+      "word": "recondite",
+      "pos": "adj.",
+      "zh": "深奧難懂的",
+      "def": "difficult to penetrate; incomprehensible to one of ordinary understanding or knowledge",
+      "syn": [],
+      "page": 8,
+      "duplicate": true
+    },
+    {
+      "word": "dictatorial",
+      "pos": "adj.",
+      "zh": "獨裁的",
+      "def": "expecting unquestioning obedience; characteristic of an absolute ruler",
+      "syn": [],
+      "page": 8
+    },
+    {
+      "word": "querulous",
+      "pos": "adj.",
+      "zh": "愛抱怨的",
+      "def": "habitually complaining",
+      "syn": [],
+      "page": 8
+    },
+    {
+      "word": "bucolic",
+      "pos": "adj.",
+      "zh": "田園的",
+      "def": "relating to the pleasant aspects of country life",
+      "syn": [],
+      "page": 8
+    },
+    {
+      "word": "rustic",
+      "pos": "adj.",
+      "zh": "鄉村的；粗野的",
+      "def": "characteristic of rural life; awkwardly simple and provincial",
+      "syn": ["rural"],
+      "page": 8
+    },
+    {
+      "word": "dogmatic",
+      "pos": "adj.",
+      "zh": "武斷的",
+      "def": "highly opinionated; not accepting that one's own beliefs may not be correct",
+      "syn": [],
+      "page": 8
+    },
+    {
+      "word": "diffident",
+      "pos": "adj.",
+      "zh": "缺乏自信的",
+      "def": "modest, reserved, lacking self-confidence",
+      "syn": [],
+      "page": 8
+    },
+    {
+      "word": "germane",
+      "pos": "adj.",
+      "zh": "切題的",
+      "def": "relevant and appropriate",
+      "syn": [],
+      "page": 8
+    },
+    {
+      "word": "aesthete",
+      "pos": "n.",
+      "zh": "審美家",
+      "def": "one who professes great sensitivity to the beauty of art and nature",
+      "syn": [],
+      "page": 8
     }
   ]
 }
