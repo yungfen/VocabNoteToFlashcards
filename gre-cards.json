@@ -1,0 +1,1005 @@
+{
+  "source": "手寫筆記本",
+  "version": "1.4",
+  "last_updated": "2026-06-25",
+  "pages": [
+    {
+      "page": 1,
+      "label": "GRE 生字 · 第 1 頁",
+      "card_count": 15
+    },
+    {
+      "page": 2,
+      "label": "GRE 生字 · 第 2 頁",
+      "card_count": 16
+    },
+    {
+      "page": 3,
+      "label": "GRE 生字 · 第 3 頁",
+      "card_count": 16
+    },
+    {
+      "page": 4,
+      "label": "GRE 生字 · 第 4 頁",
+      "card_count": 15
+    },
+    {
+      "page": 5,
+      "label": "GRE 生字 · 第 5 頁",
+      "card_count": 28
+    }
+  ],
+  "cards": [
+    {
+      "word": "exemplary",
+      "pos": "adj.",
+      "zh": "模範的、典型的",
+      "def": "serving as an example, instance or illustration",
+      "syn": [
+        "warning"
+      ],
+      "page": 1
+    },
+    {
+      "word": "fabricate",
+      "pos": "v.",
+      "zh": "羅織",
+      "def": "invent, create; to make up for the purpose of deception",
+      "syn": [
+        "construct",
+        "manufacture"
+      ],
+      "page": 1
+    },
+    {
+      "word": "dubious",
+      "pos": "adj.",
+      "zh": "可疑的、半信半疑的",
+      "def": "unsettled in opinion: doubtful; giving rise to uncertainty; questionable or suspect as to true nature or quality",
+      "syn": [
+        "a dubious plan",
+        "of doubtful promise or outcome",
+        "the practice is of dubious legality"
+      ],
+      "page": 1
+    },
+    {
+      "word": "goad",
+      "pos": "v. / n.",
+      "zh": "刺激",
+      "def": "to incite or rouse as if with a goad (spur); to drive an animal with a goad (thorn)",
+      "syn": [
+        "encourage",
+        "egg on",
+        "exhort",
+        "nudge",
+        "press",
+        "prod",
+        "prompt",
+        "urge"
+      ],
+      "page": 1
+    },
+    {
+      "word": "epitomize",
+      "pos": "v.",
+      "zh": "作為…的典型",
+      "def": "to serve as the typical or ideal example of; to make or give an epitome of",
+      "syn": [],
+      "page": 1
+    },
+    {
+      "word": "epitome",
+      "pos": "n.",
+      "zh": "縮影、典型",
+      "def": "a typical or ideal example; a representative embodiment of a quality or class",
+      "syn": [],
+      "page": 1
+    },
+    {
+      "word": "subvert",
+      "pos": "v.",
+      "zh": "顛覆",
+      "def": "to overturn or overthrow from the foundation; to pervert or corrupt by an undermining of morals, allegiance or faith",
+      "syn": [
+        "weaken",
+        "ruin"
+      ],
+      "page": 1
+    },
+    {
+      "word": "pervert",
+      "pos": "v.",
+      "zh": "使墮落、曲解",
+      "def": "cause to turn aside: corrupt",
+      "syn": [
+        "misdirect",
+        "misuse",
+        "misinterpret"
+      ],
+      "page": 1
+    },
+    {
+      "word": "undermining",
+      "pos": "n. / v.",
+      "zh": "暗中破壞、逐漸削弱",
+      "def": "the act of weakening or ruining something gradually",
+      "syn": [
+        "weaken",
+        "ruin"
+      ],
+      "page": 1
+    },
+    {
+      "word": "allegiance",
+      "pos": "n.",
+      "zh": "忠誠、效忠",
+      "def": "loyalty or commitment to a person, group, or cause",
+      "syn": [],
+      "page": 1
+    },
+    {
+      "word": "ecumenical",
+      "pos": "adj.",
+      "zh": "全基督教會的、普世的",
+      "def": "of, relating to, or representing the whole body of churches; promoting worldwide Christian unity or cooperation; worldwide or general in extent, influence, or application",
+      "syn": [],
+      "page": 1
+    },
+    {
+      "word": "parsimonious",
+      "pos": "adj.",
+      "zh": "吝嗇",
+      "def": "exhibiting or marked by parsimony; sparing, restrained",
+      "syn": [],
+      "page": 1
+    },
+    {
+      "word": "transitory",
+      "pos": "adj.",
+      "zh": "短暫的",
+      "def": "of brief duration: temporary; tending to pass away: not persistent",
+      "syn": [],
+      "page": 1
+    },
+    {
+      "word": "pastiche",
+      "pos": "n.",
+      "zh": "東拼西湊、混雜",
+      "def": "a hodgepodge of assorted things or styles drawn from various sources",
+      "syn": [
+        "botch",
+        "clutter",
+        "collage",
+        "crazy quilt",
+        "farrago",
+        "gallimaufry",
+        "agglomeration",
+        "alphabet soup",
+        "assortment"
+      ],
+      "page": 1
+    },
+    {
+      "word": "exuberant",
+      "pos": "adj.",
+      "zh": "興高采烈的、繁盛的",
+      "def": "joyously unrestrained and enthusiastic; unrestrained or elaborate especially in style; produced in extreme abundance: plentiful; extreme or excessive in degree, size or extent",
+      "syn": [
+        "effervescent",
+        "frolicsome",
+        "bouncy",
+        "bubbly",
+        "buoyant",
+        "vivacious",
+        "flamboyant",
+        "high-spirited",
+        "gamesome"
+      ],
+      "page": 1
+    },
+    {
+      "word": "intransigent",
+      "pos": "adj.",
+      "zh": "不妥協的、固執的",
+      "def": "unwilling to change one's view",
+      "syn": [
+        "adamant",
+        "adamantine",
+        "bullheaded",
+        "dogged",
+        "hard",
+        "hard-nosed",
+        "uncompromising"
+      ],
+      "page": 2,
+      "duplicate": true
+    },
+    {
+      "word": "magnanimous",
+      "pos": "adj.",
+      "zh": "寬宏大量的",
+      "def": "generous",
+      "syn": [
+        "big",
+        "chivalrous",
+        "elevated",
+        "gallant",
+        "great",
+        "greathearted"
+      ],
+      "page": 2
+    },
+    {
+      "word": "revere",
+      "pos": "v.",
+      "zh": "尊崇、敬重",
+      "def": "to show devoted deferential honor to: regard as worthy of great honor",
+      "syn": [
+        "adore",
+        "deify",
+        "glorify",
+        "reverence",
+        "venerate",
+        "worship"
+      ],
+      "page": 2
+    },
+    {
+      "word": "apt",
+      "pos": "adj.",
+      "zh": "適切的、易於…的",
+      "def": "usually fitted or qualified; having a tendency: likely; ordinarily disposed: inclined; suited to a purpose; keenly intelligent or responsive",
+      "syn": [
+        "given",
+        "inclined",
+        "prone",
+        "tending"
+      ],
+      "page": 2
+    },
+    {
+      "word": "negligent",
+      "pos": "adj.",
+      "zh": "疏忽的",
+      "def": "careless, disregardful",
+      "syn": [
+        "lax",
+        "lazy",
+        "neglectful",
+        "neglecting",
+        "remiss",
+        "slack"
+      ],
+      "page": 2
+    },
+    {
+      "word": "derelict",
+      "pos": "adj.",
+      "zh": "玩忽職守的、廢棄的",
+      "def": "abandoned especially by the owner or occupant; failing to do what should be done: negligent",
+      "syn": [],
+      "page": 2
+    },
+    {
+      "word": "obviate",
+      "pos": "v.",
+      "zh": "避免、預防",
+      "def": "to anticipate and prevent (such as a situation) or make (an action) unnecessary",
+      "syn": [
+        "avert",
+        "forestall",
+        "head off",
+        "help",
+        "preclude",
+        "prevent",
+        "stave off"
+      ],
+      "page": 2
+    },
+    {
+      "word": "straddle",
+      "pos": "v.",
+      "zh": "跨坐、騎跨",
+      "def": "to stand, sit or walk with the legs wide apart",
+      "syn": [],
+      "page": 2
+    },
+    {
+      "word": "discredit",
+      "pos": "v.",
+      "zh": "使丟臉、不信任",
+      "def": "to refuse to accept as true or accurate",
+      "syn": [
+        "abase",
+        "chasten",
+        "cheapen",
+        "debase",
+        "degrade",
+        "demean",
+        "disgrace"
+      ],
+      "page": 2
+    },
+    {
+      "word": "obfuscate",
+      "pos": "v.",
+      "zh": "使模糊、混淆",
+      "def": "to throw into shadow; to make obscure; confuse",
+      "syn": [
+        "becloud",
+        "befog",
+        "blur",
+        "cloud",
+        "confuse"
+      ],
+      "page": 2
+    },
+    {
+      "word": "abstruse",
+      "pos": "adj.",
+      "zh": "深奧難懂的",
+      "def": "difficult to comprehend",
+      "syn": [
+        "arcane",
+        "deep",
+        "esoteric",
+        "hermetic",
+        "profound",
+        "recondite",
+        "perplexing"
+      ],
+      "page": 2
+    },
+    {
+      "word": "reiterate",
+      "pos": "v.",
+      "zh": "重申",
+      "def": "to state or do over again or repeatedly, sometimes with wearying effect",
+      "syn": [],
+      "page": 2
+    },
+    {
+      "word": "extol",
+      "pos": "v.",
+      "zh": "高度讚揚",
+      "def": "to praise highly: glorify",
+      "syn": [
+        "bless",
+        "carol",
+        "celebrate",
+        "emblazon",
+        "exalt"
+      ],
+      "page": 2
+    },
+    {
+      "word": "malfeasance",
+      "pos": "n.",
+      "zh": "（公職）瀆職、不法行為",
+      "def": "wrongdoing or misconduct especially by a public official",
+      "syn": [],
+      "page": 2
+    },
+    {
+      "word": "partisan",
+      "pos": "n.",
+      "zh": "黨羽",
+      "def": "a firm adherent to a party or cause",
+      "syn": [],
+      "page": 2
+    },
+    {
+      "word": "sound",
+      "pos": "adj. / v.",
+      "zh": "穩固的、健全的；發出聲音",
+      "def": "solid, firm; to make a sound",
+      "syn": [],
+      "page": 2
+    },
+    {
+      "word": "laud",
+      "pos": "v.",
+      "zh": "讚揚、稱頌",
+      "def": "praise, extol",
+      "syn": [
+        "acclaim",
+        "accredit",
+        "applaud",
+        "cheer",
+        "crack up",
+        "hail",
+        "praise",
+        "salute",
+        "tout"
+      ],
+      "page": 3
+    },
+    {
+      "word": "prosecution",
+      "pos": "n.",
+      "zh": "起訴、檢方",
+      "def": "the act or process of prosecuting; the party by whom criminal proceedings are instituted or conducted; (obsolete) pursuit",
+      "syn": [],
+      "page": 3
+    },
+    {
+      "word": "quadrant",
+      "pos": "n.",
+      "zh": "四分之一圓周；象限",
+      "def": "a quarter of a circle's circumference; a sector",
+      "syn": [],
+      "page": 3
+    },
+    {
+      "word": "nullify",
+      "pos": "v.",
+      "zh": "使無效、廢除",
+      "def": "to make null; to make of no value or consequence",
+      "syn": [],
+      "page": 3
+    },
+    {
+      "word": "disprove",
+      "pos": "v.",
+      "zh": "反駁、證明為假",
+      "def": "to prove to be false or wrong: refute",
+      "syn": [
+        "refute"
+      ],
+      "page": 3
+    },
+    {
+      "word": "recondite",
+      "pos": "adj.",
+      "zh": "深奧難懂的",
+      "def": "difficult or impossible for one of ordinary understanding or knowledge to comprehend: deep; of, relating to, or dealing with something little known or obscure; hidden from sight: concealed",
+      "syn": [],
+      "page": 3,
+      "duplicate": true
+    },
+    {
+      "word": "spurious",
+      "pos": "adj.",
+      "zh": "假的、偽造的",
+      "def": "outwardly similar or corresponding to something without having its genuine qualities: false; of falsified or erroneously attributed origin: forged; of a deceitful nature or quality; born to parents not married to each other",
+      "syn": [],
+      "page": 3
+    },
+    {
+      "word": "warp",
+      "pos": "v. / n.",
+      "zh": "扭曲、變形",
+      "def": "to distort; distortion",
+      "syn": [
+        "distort",
+        "distortion"
+      ],
+      "page": 3
+    },
+    {
+      "word": "distend",
+      "pos": "v.",
+      "zh": "膨脹、撐大",
+      "def": "to expand, swell",
+      "syn": [
+        "expand",
+        "swell"
+      ],
+      "page": 3
+    },
+    {
+      "word": "cave in",
+      "pos": "v. (phr.)",
+      "zh": "塌陷；屈服、讓步",
+      "def": "to fall down or in as a result of physical pressure; to give up and cease resistance (as to a liking or temptation)",
+      "syn": [],
+      "page": 3
+    },
+    {
+      "word": "acquisitiveness",
+      "pos": "n.",
+      "zh": "貪求、占有欲",
+      "def": "strongly desirous of acquiring and possessing",
+      "syn": [],
+      "page": 3
+    },
+    {
+      "word": "obsequious",
+      "pos": "adj.",
+      "zh": "逢迎的、諂媚的",
+      "def": "obedient or attentive to an excessive or servile degree",
+      "syn": [
+        "fawning",
+        "deferential"
+      ],
+      "page": 3,
+      "notes": "諧音記憶：obse → 歐巴",
+      "duplicate": true
+    },
+    {
+      "word": "sequacious",
+      "pos": "adj.",
+      "zh": "順從的、缺乏獨創性的",
+      "def": "intellectually servile; ready to follow others without independent thought",
+      "syn": [],
+      "page": 3,
+      "notes": "記憶聯想：跟隨很多的"
+    },
+    {
+      "word": "assiduous",
+      "pos": "adj.",
+      "zh": "勤勉的、專心的",
+      "def": "showing great care, attention, and effort; diligent",
+      "syn": [
+        "sedulous"
+      ],
+      "page": 3,
+      "notes": "記憶聯想：坐很久的 → 非常用功 → 勤勉的"
+    },
+    {
+      "word": "dissemble",
+      "pos": "v.",
+      "zh": "隱藏、掩飾",
+      "def": "to hide one's true feelings or intentions; to disguise or conceal",
+      "syn": [
+        "dissimulate"
+      ],
+      "page": 3
+    },
+    {
+      "word": "deciduous",
+      "pos": "adj.",
+      "zh": "落葉的",
+      "def": "(of trees) shedding leaves annually; falling off or shed at a particular season or stage of growth",
+      "syn": [],
+      "page": 3,
+      "notes": "對照字：別跟 assiduous 搞混"
+    },
+    {
+      "word": "placid",
+      "pos": "adj.",
+      "zh": "平靜的、沉著的",
+      "def": "serenely free of interruption or disturbance",
+      "syn": [
+        "calm",
+        "collected",
+        "composed",
+        "cool",
+        "coolheaded",
+        "equal",
+        "level",
+        "limpid",
+        "peaceful"
+      ],
+      "page": 4
+    },
+    {
+      "word": "skittish",
+      "pos": "adj.",
+      "zh": "易受驚的、善變的",
+      "def": "lively or frisky in action: capricious; variable, fluctuating; easily frightened: restive; coy; bashful, socially shy or timid: diffident; marked by extreme caution: wary",
+      "syn": [],
+      "page": 4,
+      "notes": "☆ 重點義項：easily frightened（易受驚的）"
+    },
+    {
+      "word": "circumscribe",
+      "pos": "v.",
+      "zh": "限制、約束",
+      "def": "to constrict the range or activity of definitely and clearly: limit",
+      "syn": [
+        "limit"
+      ],
+      "page": 4
+    },
+    {
+      "word": "indecorous",
+      "pos": "adj.",
+      "zh": "不得體的、失禮的",
+      "def": "conflicting with accepted standards of good conduct or good taste",
+      "syn": [
+        "amiss",
+        "graceless",
+        "improper",
+        "inapposite",
+        "inappropriate",
+        "inapt",
+        "incongruous",
+        "unseemly"
+      ],
+      "page": 4
+    },
+    {
+      "word": "posthumous",
+      "pos": "adj.",
+      "zh": "死後的、遺作的",
+      "def": "published after the death of the author",
+      "syn": [],
+      "page": 4
+    },
+    {
+      "word": "reclusive",
+      "pos": "adj.",
+      "zh": "隱居的、遁世的",
+      "def": "marked by withdrawal from society: solitary",
+      "syn": [
+        "solitary"
+      ],
+      "page": 4
+    },
+    {
+      "word": "effusive",
+      "pos": "adj.",
+      "zh": "情感洋溢的、誇張的",
+      "def": "marked by the expression of great or excessive emotion",
+      "syn": [],
+      "page": 4
+    },
+    {
+      "word": "adhere to",
+      "pos": "v. (phr.)",
+      "zh": "緊附、堅持遵守",
+      "def": "to hold fast or stick by or as if by gluing, suction, grasping or fusing",
+      "syn": [
+        "cleave",
+        "cling",
+        "new",
+        "stick"
+      ],
+      "page": 4
+    },
+    {
+      "word": "disparage",
+      "pos": "v.",
+      "zh": "貶低、輕視",
+      "def": "to speak slightingly about (sb./sth.): to belittle the importance or value of (sb./sth.)",
+      "syn": [
+        "bad-mouth",
+        "belittle",
+        "cry down",
+        "decry",
+        "denigrate",
+        "depreciate",
+        "derogate",
+        "diminish"
+      ],
+      "page": 4
+    },
+    {
+      "word": "inure",
+      "pos": "v.",
+      "zh": "使習慣（於不快之事）",
+      "def": "to accustom to accept something undesirable; to become of advantage",
+      "syn": [
+        "fortify",
+        "harden",
+        "indurate",
+        "season",
+        "steel",
+        "strengthen",
+        "toughen"
+      ],
+      "page": 4
+    },
+    {
+      "word": "ameliorate",
+      "pos": "v.",
+      "zh": "改善、改良",
+      "def": "to make better or more tolerable; to grow better",
+      "syn": [
+        "amend",
+        "better",
+        "enhance",
+        "enrich",
+        "help",
+        "improve",
+        "meliorate",
+        "perfect"
+      ],
+      "page": 4
+    },
+    {
+      "word": "counterpoint",
+      "pos": "n.",
+      "zh": "對立面、對照",
+      "def": "an opposite position or standpoint",
+      "syn": [],
+      "page": 4
+    },
+    {
+      "word": "recalcitrant",
+      "pos": "adj.",
+      "zh": "不服管教的、頑抗的",
+      "def": "obstinately defiant of authority or restraint",
+      "syn": [
+        "balky",
+        "contrary",
+        "contumacious",
+        "defiant",
+        "disobedient",
+        "froward"
+      ],
+      "page": 4
+    },
+    {
+      "word": "perspicacious",
+      "pos": "adj.",
+      "zh": "敏銳的、有洞察力的",
+      "def": "having a ready insight into and understanding of things: discerning",
+      "syn": [
+        "behold",
+        "catch",
+        "descry",
+        "distinguish",
+        "espy",
+        "eye",
+        "look"
+      ],
+      "page": 4
+    },
+    {
+      "word": "discriminating",
+      "pos": "adj.",
+      "zh": "有眼光的、有辨別力的",
+      "def": "showing insight or understanding; discerning",
+      "syn": [],
+      "page": 4
+    },
+    {
+      "word": "understated",
+      "pos": "adj.",
+      "zh": "樸素的、低調的",
+      "def": "presented or expressed in a subtle and effective way; restrained",
+      "syn": [],
+      "page": 5
+    },
+    {
+      "word": "hyperbolize",
+      "pos": "v.",
+      "zh": "誇張",
+      "def": "to exaggerate; to use hyperbole",
+      "syn": [],
+      "page": 5
+    },
+    {
+      "word": "undercut",
+      "pos": "v.",
+      "zh": "削弱",
+      "def": "to weaken or undermine; to offer at a lower price",
+      "syn": [],
+      "page": 5
+    },
+    {
+      "word": "deference",
+      "pos": "n.",
+      "zh": "尊敬、順從",
+      "def": "humble submission and respect",
+      "syn": [
+        "deferential"
+      ],
+      "page": 5
+    },
+    {
+      "word": "lax",
+      "pos": "adj.",
+      "zh": "鬆散的、不嚴厲的",
+      "def": "not sufficiently strict, severe, or careful",
+      "syn": [],
+      "page": 5,
+      "notes": "聯想：lax + foreman（工頭/監工）→ lax control（鬆散的監管）"
+    },
+    {
+      "word": "tactless",
+      "pos": "adj.",
+      "zh": "不得體的、不圓融的",
+      "def": "having or showing a lack of skill in dealing with others",
+      "syn": [],
+      "page": 5
+    },
+    {
+      "word": "impolitic",
+      "pos": "adj.",
+      "zh": "不明智的",
+      "def": "failing to possess or display prudence: unwise",
+      "syn": [
+        "unwise"
+      ],
+      "page": 5
+    },
+    {
+      "word": "malign",
+      "pos": "adj.",
+      "zh": "惡意的",
+      "def": "evil in nature, influence, or effect: malignant",
+      "syn": [
+        "malignant"
+      ],
+      "page": 5
+    },
+    {
+      "word": "deft",
+      "pos": "adj.",
+      "zh": "靈巧的、熟練的",
+      "def": "neat and skillful in movement or action",
+      "syn": [],
+      "page": 5
+    },
+    {
+      "word": "quirky",
+      "pos": "adj.",
+      "zh": "古怪有趣的",
+      "def": "characterized by peculiar or unexpected traits",
+      "syn": [],
+      "page": 5
+    },
+    {
+      "word": "preeminent",
+      "pos": "adj.",
+      "zh": "傑出的、著名的",
+      "def": "surpassing all others: very distinguished",
+      "syn": [],
+      "page": 5
+    },
+    {
+      "word": "maladroit",
+      "pos": "adj.",
+      "zh": "笨拙的",
+      "def": "lacking skill, cleverness, or resourcefulness in handling situations: inept",
+      "syn": [
+        "inept"
+      ],
+      "page": 5
+    },
+    {
+      "word": "galvanize",
+      "pos": "v.",
+      "zh": "激勵、對…產生重大影響",
+      "def": "to stimulate or shock with or as if with an electric current; to spur into action",
+      "syn": [],
+      "page": 5,
+      "notes": "字源：來自「以電流刺激」"
+    },
+    {
+      "word": "beguile",
+      "pos": "v.",
+      "zh": "欺騙、誘騙",
+      "def": "to deceive or charm by cunning or wiles",
+      "syn": [],
+      "page": 5
+    },
+    {
+      "word": "impetuous",
+      "pos": "adj.",
+      "zh": "衝動的",
+      "def": "marked by impulsive vehemence or passion",
+      "syn": [
+        "impulsive"
+      ],
+      "page": 5
+    },
+    {
+      "word": "plod",
+      "pos": "v.",
+      "zh": "辛苦而單調地工作",
+      "def": "to work laboriously and monotonously; to walk heavily or slowly",
+      "syn": [
+        "drudge"
+      ],
+      "page": 5,
+      "notes": "字源：來自「步伐沉重地走路」"
+    },
+    {
+      "word": "sporadic",
+      "pos": "adj.",
+      "zh": "零星的、偶發的",
+      "def": "occurring occasionally, singly, or in scattered instances",
+      "syn": [],
+      "page": 5
+    },
+    {
+      "word": "latitude",
+      "pos": "n.",
+      "zh": "自由",
+      "def": "freedom of action or choice",
+      "syn": [],
+      "page": 5
+    },
+    {
+      "word": "pugnacious",
+      "pos": "adj.",
+      "zh": "好鬥的",
+      "def": "having a quarrelsome or combative nature",
+      "syn": [],
+      "page": 5
+    },
+    {
+      "word": "caricature",
+      "pos": "v.",
+      "zh": "誇張扭曲（地描繪）",
+      "def": "to represent in an exaggerated or distorted manner",
+      "syn": [
+        "burlesque"
+      ],
+      "page": 5
+    },
+    {
+      "word": "lament",
+      "pos": "v.",
+      "zh": "哀悼、悲嘆",
+      "def": "to mourn aloud; to express sorrow or regret",
+      "syn": [
+        "mourn"
+      ],
+      "page": 5
+    },
+    {
+      "word": "collude",
+      "pos": "v.",
+      "zh": "共謀、串通",
+      "def": "to conspire or cooperate secretly for a deceitful purpose",
+      "syn": [
+        "conspire",
+        "plot"
+      ],
+      "page": 5
+    },
+    {
+      "word": "propagate",
+      "pos": "v.",
+      "zh": "傳播（知識、理念）",
+      "def": "to spread or promote widely; to cause to multiply",
+      "syn": [
+        "publicize"
+      ],
+      "page": 5
+    },
+    {
+      "word": "dismantle",
+      "pos": "v.",
+      "zh": "排除、廢除（原指拆除）",
+      "def": "to take apart; to destroy the integrity or functioning of",
+      "syn": [],
+      "page": 5
+    },
+    {
+      "word": "grotesque",
+      "pos": "adj.",
+      "zh": "奇形怪狀的",
+      "def": "comically or repulsively ugly or distorted",
+      "syn": [],
+      "page": 5
+    },
+    {
+      "word": "grandiosity",
+      "pos": "n.",
+      "zh": "（心理）自認宏偉",
+      "def": "an exaggerated sense of one's own importance or grandeur",
+      "syn": [
+        "brilliance",
+        "inflation"
+      ],
+      "page": 5
+    },
+    {
+      "word": "grandiloquence",
+      "pos": "n.",
+      "zh": "（語言）誇張的表達風格",
+      "def": "a lofty, extravagantly colorful, pompous style of speech or writing",
+      "syn": [
+        "magniloquence"
+      ],
+      "page": 5
+    },
+    {
+      "word": "magniloquence",
+      "pos": "n.",
+      "zh": "豪言壯語、大言不慚",
+      "def": "a lofty and extravagant manner of speaking or writing",
+      "syn": [
+        "grandiloquence"
+      ],
+      "page": 5
+    }
+  ]
+}
