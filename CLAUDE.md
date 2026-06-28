@@ -30,6 +30,8 @@
 
 不得引入新字體、新色票、漸層、陰影主題或 emoji 裝飾（功能性 emoji 如 ⭐ 例外，但需先報備）。
 
+在 iOS 版裡，這些 token 應對應到 Swift 端等價的顏色／字體常數（例如 `AppColor` / `AppFont` enum），且維持同樣的視覺語言。
+
 ---
 
 ## 2. 版面結構（不得擅自更動）
@@ -49,7 +51,7 @@
 
 ## 3. 技術約束
 
-- 這是純前端 React 單檔 app（`gre-flashcards.jsx`）。不得引入後端、資料庫或新框架，除非我明確要求。
+- 網頁版是純前端 React 單檔 app（`gre-flashcards.jsx`）。不得引入後端、資料庫或新框架，除非我明確要求。
 - **不得使用 localStorage / sessionStorage 以外的瀏覽器儲存**做為唯一方案前，先確認執行環境。（目前進度存於瀏覽器。）
 - 卡片資料的唯一事實來源是 `gre-cards.json`。修改卡片內容時，**jsx 與 json 必須同步更新**，不可只改一邊。
 - 若同時有 `GREFlashcardModels.swift`（iOS 版種子資料），卡片內容變動時也需同步。
