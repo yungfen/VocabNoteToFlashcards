@@ -26,3 +26,12 @@
 ## 溝通提醒
 - 每完成一個階段（例如一頁 OCR、一批匯出）先停下來給我確認，不要連續自動做完好幾步
 - 涉及單字的中文解釋如果字跡模糊、你不確定，直接列出來問，不要憑常見詞義猜測填入
+
+## Agentic session protocol (blind-spot-first development)
+
+Before starting any feature that will take more than a few turns:
+1. **Blind spot pass** — search the codebase for unknown constraints, edge cases, and conflicts before touching code. Ask: "What haven't I considered?" **Proactively** report findings before writing any code: output a short blind spot report to the user (e.g. "This feature will affect X and Y — were you aware?"). Don't wait to be asked — surface the constraints the user likely doesn't know about.
+2. **Implementation plan** — write a short plan (data model changes, UI changes, what files will change) and confirm before coding.
+3. **Implementation notes** — create a temporary `implementation-notes.md` at the repo root. Log every decision that deviates from the plan under a "Deviations" heading. Delete the file after a clean commit.
+
+When a session runs into a conflict mid-implementation: pick the conservative option, log it in implementation-notes.md, keep going. Do NOT spend turns re-analyzing — document and move forward.
