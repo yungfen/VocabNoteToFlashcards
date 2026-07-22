@@ -1,100 +1,37 @@
-# CLAUDE.md — GRE 閃卡專案規範
+# 專案說明：GRE 單字 Flashcard 網頁
 
-這份檔案是給 Claude Code 的工作規範。進行任何修改前，請先讀完本檔並遵守以下規則。
+## 專案目的
+把手寫 GRE 單字筆記本（彩色分類、中英夾雜）數位化成可複習的 flashcard 網頁，
+並可匯出成 Quizlet 可匯入的格式。
 
----
+## 資料來源與處理流程
+- 原始資料來源：手寫筆記本照片（OCR）、`.numbers` 檔案、JSON 檔案
+- **OCR 流程規則：一次只處理一頁，處理完一定要先給我確認內容正確，才能繼續下一頁**
+  - 不要因為想加快速度就一次跑多頁，寧可慢一點但每頁都正確
+  - 遇到手寫字跡不確定的地方，標記出來問我，不要自己腦補猜測
+  - 驗證階段用 Excel 工作表校對（欄位：頁碼、原始英文、OCR 辨識結果、中文解釋、校對狀態、備註），
+    不要只用純文字檔案讓我逐行核對，Excel 表格才方便勾選跟篩選
+- 輸出格式：Tab-delimited `.txt`（Quizlet 匯入格式），欄位為 `單字\t中文解釋`
 
-## 0. 最高原則：先報備，再動手
+## 目前資料狀態（如果不確定就先問，不要假設已完成）
+- 已完成轉換：`.numbers` 檔（63 字）、JSON 檔（90 字）
+- 進行中：645 張卡片的 OCR 輸出（來自 33 頁手寫筆記），**尚未完成正確性驗證**，
+  驗證完成前不要拿這批資料做任何衍生處理（例如自動分類、去重、匯出）
 
-**任何涉及視覺、版面、配色、字體、間距的改動，動手前先用一句話說明你打算改什麼，等我確認後才寫程式。** 不要先斬後奏。
+## 技術偏好
+- 前端偏好簡單直接的實作，不需要過度抽象化的元件架構（這是個人工具，不是要交付給團隊維護的產品）
+- 批次查字典功能：注意 API rate limit，避免短時間內大量請求被擋
+- 匯出檔案要先讓我看過內容格式再產生最終檔案，避免格式跟 Quizlet 不相容
 
-如果我的指令只提到功能（例如「加一個排序按鈕」），預設**不更動任何既有外觀**。功能與外觀是兩件事，沒有被明確要求改外觀時，外觀一律維持原樣。
+## 溝通提醒
+- 每完成一個階段（例如一頁 OCR、一批匯出）先停下來給我確認，不要連續自動做完好幾步
+- 涉及單字的中文解釋如果字跡模糊、你不確定，直接列出來問，不要憑常見詞義猜測填入
 
----
+## Agentic session protocol (blind-spot-first development)
 
-## 1. 設計 token（唯一可用的調色盤）
+Before starting any feature that will take more than a few turns:
+1. **Blind spot pass** — search the codebase for unknown constraints, edge cases, and conflicts before touching code. Ask: "What haven't I considered?" **Proactively** report findings before writing any code: output a short blind spot report to the user (e.g. "This feature will affect X and Y — were you aware?"). Don't wait to be asked — surface the constraints the user likely doesn't know about.
+2. **Implementation plan** — write a short plan (data model changes, UI changes, what files will change) and confirm before coding.
+3. **Implementation notes** — create a temporary `implementation-notes.md` at the repo root. Log every decision that deviates from the plan under a "Deviations" heading. Delete the file after a clean commit.
 
-配色**只能**使用下列變數，不得新增、調整或自創顏色：
-
-| 名稱 | 值 | 用途 |
-|---|---|---|
-| PAPER | `#FBFAF6` | 背景（米白筆記紙）|
-| INK | `#1F3A5F` | 主要文字（藍黑墨水）|
-| RED | `#D7263D` | 強調 / 中文 / 紅螢光筆刷 |
-| RED_SOFT | `rgba(215,38,61,0.22)` | 螢光筆刷半透明色塊 |
-| LINE | `#E4E0D4` | 分隔線、邊框、橫線 |
-
-字體**只能**用這兩組：
-- 標題 / 單字：`DISPLAY = 'Georgia', 'Times New Roman', serif`
-- 內文 / UI：`BODY = 'Helvetica Neue', system-ui, -apple-system, sans-serif`
-
-不得引入新字體、新色票、漸層、陰影主題或 emoji 裝飾（功能性 emoji 如 ⭐ 例外，但需先報備）。
-
-在 iOS 版裡，這些 token 應對應到 Swift 端等價的顏色／字體常數（例如 `AppColor` / `AppFont` enum），且維持同樣的視覺語言。
-
----
-
-## 2. 版面結構（不得擅自更動）
-
-現有的版面結構是經過多次校對確認的，請勿重排：
-
-- 頂部：標題列（頁籤 + 已熟/待複習/總數）→ 進度條 → 設定列（排序、評分方式）
-- 中段：左右箭頭 + 卡片（翻面式，正面單字、背面中文+定義+同義詞+備註）
-- 底部：卡片位置指示 → 評分區（依模式顯示按鈕或滑動提示）
-
-卡片設計重點（招牌元素，不可移除或替換）：
-- 正面單字下方的紅螢光筆刷動畫（從左刷入）
-- 背面中文用 RED 色、靠左；詞性標記在左上
-- 重複字在正面左上顯示紅色 ⭐
-
----
-
-## 3. 技術約束
-
-- 網頁版是純前端 React 單檔 app（`gre-flashcards.jsx`）。不得引入後端、資料庫或新框架，除非我明確要求。
-- **不得使用 localStorage / sessionStorage 以外的瀏覽器儲存**做為唯一方案前，先確認執行環境。（目前進度存於瀏覽器。）
-- 卡片資料的唯一事實來源是 `gre-cards.json`。修改卡片內容時，**jsx 與 json 必須同步更新**，不可只改一邊。
-- 若同時有 `GREFlashcardModels.swift`（iOS 版種子資料），卡片內容變動時也需同步。
-
----
-
-## 4. 工作方式
-
-- **小步走**：一次只做一件事，做完即 `git commit`，commit 訊息講清楚改了什麼。
-- **可回滾**：任何改動都應能用 `git diff` 一眼看出範圍。不要在一個 commit 裡混入多項不相關變更。
-- **驗證**：改完程式後，先做語法/結構檢查（括號配對、卡片數量、無空白中文欄位）再交付。
-- **不臆測**：辨識或內容有不確定處，標示出來問我，不要自行補上看似合理的內容當作確定。
-
----
-
-## 5. 卡片資料格式（參考）
-
-每張卡片的欄位：
-
-```json
-{
-  "word": "單字",
-  "pos": "詞性，如 adj. / v. / n.",
-  "zh": "中文核心譯義（台灣慣用語）",
-  "def": "英文定義",
-  "syn": ["同義詞"],
-  "notes": "記憶聯想或備註（選填）",
-  "duplicate": true,
-  "page": 1
-}
-```
-
-規則：
-- 中文用**台灣慣用語**，簡短核心譯義（如 obviate →「避免、預防」）。
-- 單字本中重複出現的字標 `duplicate: true`，不重複建卡。
-- `zh` 欄位不得留空。
-
----
-
-## 6. 這個專案的脈絡（背景）
-
-這是把一本手寫 GRE 單字筆記（紅螢光標記、中英混雜、約 38 面）逐頁辨識、校對後數位化成的閃卡工具。
-
-**辨識手寫筆記這一步不在 Claude Code 的能力範圍**（需要多模態看圖），那一步在 Claude 的 chat 介面完成。Claude Code 負責的是辨識**之後**的工作：資料入庫、git 管理、產出 Anki 檔、間隔複習邏輯、未來的 iOS 版。
-
-請守住這個分工，不要嘗試「辨識」或代為填入未經校對的單字內容。
+When a session runs into a conflict mid-implementation: pick the conservative option, log it in implementation-notes.md, keep going. Do NOT spend turns re-analyzing — document and move forward.
